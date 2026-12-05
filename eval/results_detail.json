@@ -1,0 +1,1550 @@
+[
+ {
+  "design": "specialised",
+  "id": 1,
+  "question": "How many dengue cases did Sri Lanka have in total in 2017?",
+  "calls": [
+   {
+    "tool": "dengue_cases",
+    "args": {
+     "year_to": 2017,
+     "year_from": 2017
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2017, Sri Lanka had a total of **174,687** reported dengue cases.",
+  "seconds": 16.75,
+  "correct": true,
+  "first_tool": "dengue_cases",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 2,
+  "question": "How many dengue cases were reported in Kandy in 2023?",
+  "calls": [
+   {
+    "tool": "dengue_cases",
+    "args": {
+     "group_by": "year",
+     "district": "Kandy",
+     "year_from": 2023,
+     "year_to": 2023
+    },
+    "error": false
+   }
+  ],
+  "answer": "There were **8,553** dengue cases reported in Kandy in 2023.",
+  "seconds": 10.35,
+  "correct": true,
+  "first_tool": "dengue_cases",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 3,
+  "question": "What was the dengue case count for Jaffna in 2022?",
+  "calls": [
+   {
+    "tool": "dengue_cases",
+    "args": {
+     "group_by": "year",
+     "district": "Jaffna",
+     "year_from": 2022,
+     "year_to": 2022
+    },
+    "error": false
+   }
+  ],
+  "answer": "The dengue case count for Jaffna in 2022 was **2,572**.",
+  "seconds": 11.78,
+  "correct": true,
+  "first_tool": "dengue_cases",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 4,
+  "question": "Gampaha dengue cases in 2019?",
+  "calls": [
+   {
+    "tool": "dengue_cases",
+    "args": {
+     "group_by": "year",
+     "year_to": 2019,
+     "year_from": 2019,
+     "district": "Gampaha"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2019, there were **13,447** reported dengue cases in Gampaha district.",
+  "seconds": 12.19,
+  "correct": true,
+  "first_tool": "dengue_cases",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 5,
+  "question": "How many dengue cases did nuwara eliya have in 2024?",
+  "calls": [
+   {
+    "tool": "dengue_cases",
+    "args": {
+     "year_to": 2024,
+     "district": "Nuwara Eliya",
+     "year_from": 2024,
+     "group_by": "year"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2024, Nuwara Eliya had a total of **356** reported dengue cases.",
+  "seconds": 13.7,
+  "correct": true,
+  "first_tool": "dengue_cases",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 6,
+  "question": "Which district had the most dengue cases in 2017?",
+  "calls": [
+   {
+    "tool": "rank_districts",
+    "args": {
+     "metric": "dengue_cases",
+     "year": 2017,
+     "order": "highest",
+     "top_n": 1
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2017, the district with the most dengue cases was **Colombo** with **32,882** cases.",
+  "seconds": 10.69,
+  "correct": true,
+  "first_tool": "rank_districts",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 7,
+  "question": "Which three districts had the most dengue cases in 2017?",
+  "calls": [
+   {
+    "tool": "rank_districts",
+    "args": {
+     "year": 2017,
+     "top_n": 3,
+     "metric": "dengue_cases",
+     "order": "highest"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2017, the three districts with the most dengue cases were:\n\n1. **Colombo**: 32,882 cases\n2. **Gampaha**: 28,694 cases\n3. **Kandy**: 14,090 cases",
+  "seconds": 12.07,
+  "correct": true,
+  "first_tool": "rank_districts",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 8,
+  "question": "Which district had the fewest dengue cases in 2025?",
+  "calls": [
+   {
+    "tool": "rank_districts",
+    "args": {
+     "metric": "dengue_cases",
+     "year": 2025,
+     "top_n": 1,
+     "order": "lowest"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2025, **Mullaitivu** had the fewest dengue cases in Sri Lanka, with a total of **67** reported cases.",
+  "seconds": 11.18,
+  "correct": true,
+  "first_tool": "rank_districts",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 9,
+  "question": "Which district got the most rain in 2024?",
+  "calls": [
+   {
+    "tool": "rank_districts",
+    "args": {
+     "year": 2024,
+     "order": "highest",
+     "top_n": 1,
+     "metric": "rainfall_mm"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2024, the district that received the most rain was **Ratnapura**, with a total of **3,803.6 mm** of rainfall.",
+  "seconds": 12.3,
+  "correct": true,
+  "first_tool": "rank_districts",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 10,
+  "question": "Which district was the driest in 2024 by total rainfall?",
+  "calls": [
+   {
+    "tool": "rank_districts",
+    "args": {
+     "metric": "rainfall_mm",
+     "year": 2024,
+     "order": "lowest",
+     "top_n": 1
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2024, the driest district in Sri Lanka by total rainfall was **Mannar**, with a total of **1,198.3 mm**.",
+  "seconds": 11.74,
+  "correct": true,
+  "first_tool": "rank_districts",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 11,
+  "question": "What was the hottest district on average in 2025?",
+  "calls": [
+   {
+    "tool": "rank_districts",
+    "args": {
+     "top_n": 1,
+     "order": "highest",
+     "year": 2025,
+     "metric": "avg_temperature_c"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The hottest district on average in 2025 was **Mannar**, with an average temperature of **27.93\u00b0C**.",
+  "seconds": 10.33,
+  "correct": true,
+  "first_tool": "rank_districts",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 12,
+  "question": "Which district had the coolest average temperature in 2025?",
+  "calls": [
+   {
+    "tool": "rank_districts",
+    "args": {
+     "metric": "avg_temperature_c",
+     "top_n": 1,
+     "order": "lowest",
+     "year": 2025
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2025, **Nuwara Eliya** had the coolest average temperature at **15.3\u00b0C**.",
+  "seconds": 7.91,
+  "correct": true,
+  "first_tool": "rank_districts",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 13,
+  "question": "What is the dengue forecast for Matale for the next 4 weeks?",
+  "calls": [
+   {
+    "tool": "dengue_forecast",
+    "args": {
+     "district": "Matale"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The dengue forecast for Matale for the next 4 weeks (following 13 September 2026) is **452 cases**. \n\n- **Risk Level:** High (the forecast significantly exceeds the district's usual high level threshold of 69 cases)\n- **Previous 4 weeks:** 161 cases",
+  "seconds": 11.89,
+  "correct": true,
+  "first_tool": "dengue_forecast",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 14,
+  "question": "Is Colombo at high risk of dengue in the coming weeks?",
+  "calls": [
+   {
+    "tool": "dengue_forecast",
+    "args": {
+     "district": "Colombo"
+    },
+    "error": false
+   }
+  ],
+  "answer": "No, Colombo is not currently at high risk of dengue. The forecast for the coming 4 weeks is 227 cases, which is well below the district's usual high level (alert level) of 869 cases, placing its risk level at **Normal**.",
+  "seconds": 10.15,
+  "correct": true,
+  "first_tool": "dengue_forecast",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 15,
+  "question": "Which district has the highest dengue forecast for the next 4 weeks?",
+  "calls": [
+   {
+    "tool": "dengue_forecast",
+    "args": {},
+    "error": false
+   }
+  ],
+  "answer": "The district with the highest dengue forecast for the next 4 weeks is **Matale**, with a forecasted 452 cases (High risk level).",
+  "seconds": 10.7,
+  "correct": true,
+  "first_tool": "dengue_forecast",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 16,
+  "question": "What is the 4-week dengue forecast for Kandy?",
+  "calls": [
+   {
+    "tool": "dengue_forecast",
+    "args": {
+     "district": "Kandy"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The 4-week dengue forecast for Kandy (starting after September 13, 2026) is **56 cases**, compared to 47 cases in the last 4 reported weeks. The risk level is **Normal** (well below the district's usual high level of 244 cases).",
+  "seconds": 11.2,
+  "correct": true,
+  "first_tool": "dengue_forecast",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 17,
+  "question": "What was the average retail price of white rice in Sri Lanka in 2024?",
+  "calls": [
+   {
+    "tool": "list_commodities",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "food_price_trend",
+    "args": {
+     "commodity": "Rice (white)",
+     "year_to": 2024,
+     "year_from": 2024
+    },
+    "error": false
+   }
+  ],
+  "answer": "The average retail price of white rice (Rice (white)) in Sri Lanka in 2024 was **251.81 LKR per KG**.",
+  "seconds": 14.73,
+  "correct": true,
+  "first_tool": "list_commodities",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 18,
+  "question": "How much did eggs cost on average in 2025?",
+  "calls": [
+   {
+    "tool": "list_commodities",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "food_price_trend",
+    "args": {
+     "year_to": 2025,
+     "year_from": 2025,
+     "commodity": "Eggs"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2025, eggs cost an average of **32.06 LKR per unit** across Sri Lankan markets.",
+  "seconds": 13.71,
+  "correct": true,
+  "first_tool": "list_commodities",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 19,
+  "question": "What was the average retail price of a coconut in Colombo markets in 2024?",
+  "calls": [
+   {
+    "tool": "list_commodities",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "food_price_trend",
+    "args": {
+     "district": "Colombo",
+     "commodity": "Coconut",
+     "year_from": 2024,
+     "year_to": 2024
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2024, the average retail price of a coconut in Colombo markets was **107.65 LKR** per unit.",
+  "seconds": 12.91,
+  "correct": true,
+  "first_tool": "list_commodities",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 20,
+  "question": "Average retail price of lentils in 2023?",
+  "calls": [
+   {
+    "tool": "list_commodities",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "food_price_trend",
+    "args": {
+     "year_from": 2023,
+     "year_to": 2023,
+     "commodity": "Lentils"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The average retail price of lentils (per KG) in Sri Lanka in 2023 was **316.33 LKR**.",
+  "seconds": 13.14,
+  "correct": true,
+  "first_tool": "list_commodities",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 21,
+  "question": "What did a kilo of wheat flour cost on average in 2022?",
+  "calls": [
+   {
+    "tool": "list_commodities",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "food_price_trend",
+    "args": {
+     "year_to": 2022,
+     "commodity": "Wheat flour",
+     "year_from": 2022
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2022, the average retail price of a kilo of wheat flour across all markets in Sri Lanka was **211.46 LKR**.",
+  "seconds": 13.17,
+  "correct": true,
+  "first_tool": "list_commodities",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 22,
+  "question": "How many food markets are in the data?",
+  "calls": [
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT count(*) FROM markets"
+    },
+    "error": false
+   }
+  ],
+  "answer": "There are **44** food markets in the data.",
+  "seconds": 9.29,
+  "correct": true,
+  "first_tool": "run_sql",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 23,
+  "question": "Which province is Polonnaruwa in?",
+  "calls": [
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT province FROM districts WHERE district = 'Polonnaruwa'"
+    },
+    "error": false
+   }
+  ],
+  "answer": "Polonnaruwa is in the **North Central** province.",
+  "seconds": 8.24,
+  "correct": true,
+  "first_tool": "run_sql",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 24,
+  "question": "How many districts are in Uva province?",
+  "calls": [
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT count(*), string_agg(district_name, ', ') FROM districts WHERE province = 'Uva';"
+    },
+    "error": true
+   },
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT count(*), string_agg(district, ', ') FROM districts WHERE province = 'Uva';"
+    },
+    "error": false
+   }
+  ],
+  "answer": "There are **2** districts in Uva province: Badulla and Monaragala.",
+  "seconds": 19.46,
+  "correct": true,
+  "first_tool": "run_sql",
+  "right_first_tool": true,
+  "steps": 3,
+  "tool_errors": 1
+ },
+ {
+  "design": "specialised",
+  "id": 25,
+  "question": "What is the highest number of dengue cases one district ever reported in a single week, and where?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, year, week, week_start, week_end, cases FROM dengue_cases ORDER BY cases DESC LIMIT 1;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The highest number of dengue cases reported in a single week by any district was **2,631 cases**, reported by **Gampaha** district during week 28 (July 8 \u2013 July 14, 2017).",
+  "seconds": 12.21,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 26,
+  "question": "What was the average weekly humidity in Colombo in 2023?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT AVG(avg_humidity_pct) AS avg_humidity FROM weather_weekly WHERE district = 'Colombo' AND EXTRACT(YEAR FROM week_end) = 2023"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The average weekly humidity in Colombo in 2023 was approximately **85.23%**.",
+  "seconds": 12.54,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 27,
+  "question": "How many dengue cases were there in the Western province in 2025?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "\nSELECT d.district, SUM(c.cases) AS total_cases\nFROM dengue_cases c\nJOIN districts d ON c.district = d.district\nWHERE d.province = 'Western' AND c.year = 2025\nGROUP BY d.district;\n"
+    },
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "\nSELECT SUM(c.cases) AS total_cases\nFROM dengue_cases c\nJOIN districts d ON c.district = d.district\nWHERE d.province = 'Western' AND c.year = 2025;\n"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2025, there were a total of **21,930** reported dengue cases in the Western Province, broken down by district as follows:\n\n* **Colombo:** 11,915 cases\n* **Gampaha:** 7,583 cases\n* **Kalutara:** 2,432 cases",
+  "seconds": 18.01,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 3,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 28,
+  "question": "How many food markets are in Jaffna district?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT count(*) FROM markets WHERE district = 'Jaffna';"
+    },
+    "error": false
+   }
+  ],
+  "answer": "There is **1** food market listed in Jaffna district.",
+  "seconds": 13.72,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 29,
+  "question": "What data do you have about Sri Lanka, and which years does it cover?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   }
+  ],
+  "answer": "We have the following public data for Sri Lanka:\n\n1. **Dengue Cases**: Weekly reported dengue cases across all 26 health districts/areas from **late 2006 to September 2026** (sourced from the Epidemiology Unit, Ministry of Health).\n2. **Weather Data**: Weekly weather data (rainfall, temperature, humidity) covering the same period as the dengue records (**late 2006 to September 2026**), sourced from Open-Meteo.\n3. **Food Prices**: Monthly retail and wholesale food market prices (covering commodities like rice, coconut, eggs, and flour) from **January 2004 to September 2025**, sourced from the World Food Programme.\n4. **Geography**: Details on 26 districts and 44 food markets across Sri Lanka's 9 provinces.",
+  "seconds": 9.38,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "specialised",
+  "id": 30,
+  "question": "Which food items can I look up prices for? Name a few.",
+  "calls": [
+   {
+    "tool": "list_commodities",
+    "args": {},
+    "error": false
+   }
+  ],
+  "answer": "You can look up prices for a wide range of food commodities in Sri Lanka. Some examples include:\n\n- **Rice** (e.g., Rice (white), Rice (medium grain))\n- **Vegetables & Produce** (e.g., Carrots, Cabbage, Tomatoes, Potatoes, Onions, Bananas, Papaya)\n- **Proteins & Dairy** (e.g., Eggs, Lentils, Meat (chicken, broiler), Fish varieties like skipjack tuna and dry sprats)\n- **Pantry Staples** (e.g., Coconut, Chili, Sugar, Wheat flour)",
+  "seconds": 8.27,
+  "correct": true,
+  "first_tool": "list_commodities",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 1,
+  "question": "How many dengue cases did Sri Lanka have in total in 2017?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT SUM(cases) AS total_cases FROM dengue_cases WHERE year = 2017"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2017, Sri Lanka recorded a total of **174,687** dengue cases.",
+  "seconds": 15.61,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 2,
+  "question": "How many dengue cases were reported in Kandy in 2023?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT SUM(cases) AS total_cases FROM dengue_cases WHERE district = 'Kandy' AND year = 2023;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2023, there were **8,553** dengue cases reported in Kandy.",
+  "seconds": 12.89,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 3,
+  "question": "What was the dengue case count for Jaffna in 2022?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT SUM(cases) AS total_cases FROM dengue_cases WHERE district = 'Jaffna' AND year = 2022;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The total dengue case count for Jaffna in 2022 was **2,572**.",
+  "seconds": 18.84,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 4,
+  "question": "Gampaha dengue cases in 2019?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT SUM(cases) AS total_cases FROM dengue_cases WHERE district = 'Gampaha' AND year = 2019;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2019, there were a total of **13,447** reported dengue cases in the Gampaha district.",
+  "seconds": 12.43,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 5,
+  "question": "How many dengue cases did nuwara eliya have in 2024?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT SUM(cases) AS total_cases FROM dengue_cases WHERE district = 'Nuwara Eliya' AND year = 2024;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "Nuwara Eliya recorded **356** dengue cases in 2024.",
+  "seconds": 14.06,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 6,
+  "question": "Which district had the most dengue cases in 2017?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, SUM(cases) AS total_cases FROM dengue_cases WHERE year = 2017 GROUP BY district ORDER BY total_cases DESC LIMIT 1;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2017, the district with the most dengue cases was **Colombo** with **32,882** reported cases.",
+  "seconds": 12.92,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 7,
+  "question": "Which three districts had the most dengue cases in 2017?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, SUM(cases) AS total_cases FROM dengue_cases WHERE year = 2017 GROUP BY district ORDER BY total_cases DESC LIMIT 3;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The three districts with the most dengue cases in 2017 were:\n\n1. **Colombo** \u2013 32,882 cases\n2. **Gampaha** \u2013 28,694 cases\n3. **Kandy** \u2013 14,090 cases",
+  "seconds": 14.47,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 8,
+  "question": "Which district had the fewest dengue cases in 2025?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, SUM(cases) AS total_cases FROM dengue_cases WHERE year = 2025 GROUP BY district ORDER BY total_cases ASC LIMIT 5"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2025, **Mullaitivu** had the fewest dengue cases, with a total of **67** recorded cases.",
+  "seconds": 10.84,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 9,
+  "question": "Which district got the most rain in 2024?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, SUM(rain_mm) as total_rain FROM weather_weekly WHERE strftime('%Y', week_end) = '2024' GROUP BY district ORDER BY total_rain DESC LIMIT 1;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2024, **Ratnapura** received the most rain, with a total of approximately **3,803.6 mm**.",
+  "seconds": 13.03,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 10,
+  "question": "Which district was the driest in 2024 by total rainfall?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, SUM(rain_mm) AS total_rain\nFROM weather_weekly\nWHERE strftime('%Y', week_end) = '2024'\nGROUP BY district\nORDER BY total_rain ASC\nLIMIT 1;\n"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The driest district in 2024 by total rainfall was **Mannar**, with a total rainfall of **1,198.3 mm**.",
+  "seconds": 9.78,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 11,
+  "question": "What was the hottest district on average in 2025?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, AVG(avg_temp_c) AS mean_temp \nFROM weather_weekly \nWHERE strftime('%Y', week_end) = '2025' \nGROUP BY district \nORDER BY mean_temp DESC \nLIMIT 1;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The hottest district on average in 2025 was **Mannar**, with a mean temperature of approximately **27.93 \u00b0C**.",
+  "seconds": 15.46,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 12,
+  "question": "Which district had the coolest average temperature in 2025?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, AVG(avg_temp_c) AS mean_temp \nFROM weather_weekly \nWHERE strftime('%Y', week_end) = '2025' \nGROUP BY district \nORDER BY mean_temp ASC \nLIMIT 1;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "In 2025, **Nuwara Eliya** had the coolest average temperature, with a mean of **15.30\u00b0C**.",
+  "seconds": 11.39,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 13,
+  "question": "What is the dengue forecast for Matale for the next 4 weeks?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT * FROM dengue_cases WHERE district = 'Matale' ORDER BY year DESC, week DESC LIMIT 5"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The dataset contains dengue cases up to week 37 of 2026 (week ending 13 September 2026), but does not include a predictive forecasting model or data for future weeks beyond the recorded surveillance records.",
+  "seconds": 10.86,
+  "correct": false,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 14,
+  "question": "Is Colombo at high risk of dengue in the coming weeks?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, year, week, week_end, cases FROM dengue_cases WHERE district = 'Colombo' ORDER BY year DESC, week DESC LIMIT 5"
+    },
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT week_end, cases FROM dengue_cases WHERE district = 'Colombo' ORDER BY week_end DESC LIMIT 10"
+    },
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT w.week_end, w.rain_mm, w.avg_temp_c, w.avg_humidity_pct, d.cases \nFROM weather_weekly w \nJOIN dengue_cases d ON w.district = d.district AND w.week_end = d.week_end \nWHERE w.district = 'Colombo' \nORDER BY w.week_end DESC LIMIT 5"
+    },
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT MAX(week_end) FROM dengue_cases"
+    },
+    "error": false
+   }
+  ],
+  "answer": "Based on the latest available public data up to September 13, 2026, Colombo's weekly dengue cases have been on a downward trend over the previous two months:\n\n* **Week ending July 12, 2026:** 1,625 cases\n* **Week ending August 2, 2026:** 993 cases\n* **Week ending August 23, 2026:** 466 cases\n* **Week ending September 6, 2026:** 186 cases\n* **Week ending September 13, 2026:** 11 cases (with 49.5 mm of rainfall and an average temperature of 28.3\u00b0C)\n\nWhile historical seasonal peaks and ongoing rainfall (such as ~49.5 mm in mid-September) mean mosquito breeding conditions remain present, reported cases dropped sharply to just 11 in the most recent week recorded.",
+  "seconds": 25.42,
+  "correct": false,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 5,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 15,
+  "question": "Which district has the highest dengue forecast for the next 4 weeks?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT * FROM dengue_cases ORDER BY week_end DESC LIMIT 30"
+    },
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT * FROM sqlite_master WHERE type='table';"
+    },
+    "error": false
+   }
+  ],
+  "answer": "Based on the available database tables (`districts`, `dengue_cases`, `weather_weekly`, `markets`, `food_prices`), there is no forecast data or forecast table stored in the database. The `dengue_cases` table contains historical weekly reported cases up to September 2026. \n\nKey recent cases for the week ending 2026-09-13:\n- **Matale**: 139 cases\n- **Kilinochchi**: 101 cases\n- **Galle**: 56 cases",
+  "seconds": 15.68,
+  "correct": false,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 3,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 16,
+  "question": "What is the 4-week dengue forecast for Kandy?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT * FROM dengue_cases WHERE district = 'Kandy' ORDER BY week_end DESC LIMIT 10;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The database provides weekly dengue case data up to September 13, 2026 (Week 37), but does not contain a specific predictive forecasting model or table for future dengue cases.",
+  "seconds": 15.9,
+  "correct": false,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 17,
+  "question": "What was the average retail price of white rice in Sri Lanka in 2024?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT AVG(price_lkr) AS avg_price\nFROM food_prices f\nJOIN markets m ON f.market_id = m.market_id\nWHERE f.commodity = 'Rice (white)'\n  AND f.price_type = 'Retail'\n  AND EXTRACT(YEAR FROM f.date) = 2024;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The average retail price of white rice in Sri Lanka in 2024 was **251.81 LKR** per unit (typically per kg).",
+  "seconds": 12.11,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 18,
+  "question": "How much did eggs cost on average in 2025?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT AVG(price_lkr) FROM food_prices WHERE commodity = 'Eggs' AND EXTRACT(YEAR FROM date) = 2025;"
+    },
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT unit, MIN(date), MAX(date) FROM food_prices WHERE commodity = 'Eggs' AND EXTRACT(YEAR FROM date) = 2025 GROUP BY unit;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "On average, eggs cost **32.06 LKR** per unit (each) in 2025 (based on data available up to September 2025).",
+  "seconds": 20.55,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 3,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 19,
+  "question": "What was the average retail price of a coconut in Colombo markets in 2024?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "\nSELECT AVG(f.price_lkr) as avg_price\nFROM food_prices f\nJOIN markets m ON f.market_id = m.market_id\nWHERE m.district = 'Colombo'\n  AND f.commodity = 'Coconut'\n  AND f.price_type = 'Retail'\n  AND EXTRACT(YEAR FROM f.date) = 2024\n"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The average retail price of a coconut in Colombo markets in 2024 was **107.65 LKR**.",
+  "seconds": 13.51,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 20,
+  "question": "Average retail price of lentils in 2023?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT DISTINCT commodity FROM food_prices WHERE commodity LIKE '%Lentil%' OR commodity LIKE '%lentil%' OR commodity LIKE '%Dhal%' OR commodity LIKE '%dhal%'"
+    },
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT AVG(price_lkr) AS avg_price\nFROM food_prices\nWHERE commodity = 'Lentils'\n  AND price_type = 'Retail'\n  AND EXTRACT(YEAR FROM date) = 2023"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The average retail price of lentils in 2023 was **316.33 LKR** per unit (kg).",
+  "seconds": 15.33,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 3,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 21,
+  "question": "What did a kilo of wheat flour cost on average in 2022?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT AVG(price_lkr) AS avg_price\nFROM food_prices\nWHERE commodity = 'Wheat flour'\n  AND strftime('%Y', date) = '2022'\n"
+    },
+    "error": false
+   }
+  ],
+  "answer": "On average, a kilo of wheat flour cost **211.46 LKR** in 2022.",
+  "seconds": 12.15,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 22,
+  "question": "How many food markets are in the data?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   }
+  ],
+  "answer": "Based on the data guide, there are **44** food markets in the data (including the 'National Average' market).",
+  "seconds": 6.93,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 23,
+  "question": "Which province is Polonnaruwa in?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT province FROM districts WHERE district = 'Polonnaruwa';"
+    },
+    "error": false
+   }
+  ],
+  "answer": "Polonnaruwa is in the **North Central** province.",
+  "seconds": 11.2,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 24,
+  "question": "How many districts are in Uva province?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district FROM districts WHERE province = 'Uva';"
+    },
+    "error": false
+   }
+  ],
+  "answer": "There are **2** districts in Uva province:\n1. Badulla\n2. Monaragala",
+  "seconds": 12.26,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 25,
+  "question": "What is the highest number of dengue cases one district ever reported in a single week, and where?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT district, year, week, cases FROM dengue_cases ORDER BY cases DESC LIMIT 1;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The highest number of dengue cases reported in a single week by any district was **2,631 cases**, which occurred in the **Gampaha** district during week 28 of **2017**.",
+  "seconds": 12.03,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 26,
+  "question": "What was the average weekly humidity in Colombo in 2023?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT AVG(avg_humidity_pct) AS avg_humidity FROM weather_weekly WHERE district = 'Colombo' AND EXTRACT(YEAR FROM week_end) = 2023;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "The average weekly humidity in Colombo in 2023 was approximately **85.23%**.",
+  "seconds": 11.11,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 27,
+  "question": "How many dengue cases were there in the Western province in 2025?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT SUM(d.cases) \nFROM dengue_cases d \nJOIN districts dist ON d.district = dist.district \nWHERE dist.province = 'Western' AND d.year = 2025;"
+    },
+    "error": false
+   }
+  ],
+  "answer": "There were **21,930** dengue cases reported in the Western Province in 2025.",
+  "seconds": 10.86,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 2,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 28,
+  "question": "How many food markets are in Jaffna district?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT COUNT(*) AS market_count FROM markets WHERE district = 'Jaffna';"
+    },
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT market FROM markets WHERE district = 'Jaffna';"
+    },
+    "error": false
+   }
+  ],
+  "answer": "There is **1** food market listed in Jaffna district (named \"Jaffna\").",
+  "seconds": 14.9,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 3,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 29,
+  "question": "What data do you have about Sri Lanka, and which years does it cover?",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   }
+  ],
+  "answer": "We have public data for Sri Lanka covering the following topics and time periods:\n\n1. **Dengue Cases**: Weekly reported dengue cases by district (covering 26 health areas, including the 25 districts plus Kalmunai) from **late 2006 to September 13, 2026**. (Source: Ministry of Health).\n2. **Weekly Weather**: Weekly rainfall (mm), average temperature (\u00b0C), and average humidity (%) matching the dengue data timeline. (Source: Open-Meteo).\n3. **Food Markets & Prices**: Monthly retail and wholesale food prices across 44 markets (including a national average) covering **January 2004 to September 2025**. (Source: World Food Programme / HDX).\n4. **Districts & Geography**: Information on Sri Lanka's 25 districts and 9 provinces, including coordinates and administrative boundaries.",
+  "seconds": 8.01,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": true,
+  "steps": 1,
+  "tool_errors": 0
+ },
+ {
+  "design": "sql_only",
+  "id": 30,
+  "question": "Which food items can I look up prices for? Name a few.",
+  "calls": [
+   {
+    "tool": "get_data_guide",
+    "args": {},
+    "error": false
+   },
+   {
+    "tool": "run_sql",
+    "args": {
+     "query": "SELECT DISTINCT commodity FROM food_prices ORDER BY commodity LIMIT 15"
+    },
+    "error": false
+   }
+  ],
+  "answer": "You can look up prices for a wide variety of food items in the database. Examples include:\n\n- **Bananas**\n- **Beans** (and **Beans (mung)**)\n- **Cabbage**\n- **Carrots**\n- **Chili (red, dry raw)**\n- **Coconut**\n- **Eggs**\n- **Fish** (various types such as **Fish (dry, sprats)** and **Fish (goldstripe sardinella)**)\n- **Rice** (e.g., *Rice (white)*, *Rice (red nadu)*)\n- **Wheat flour**",
+  "seconds": 15.07,
+  "correct": true,
+  "first_tool": "get_data_guide",
+  "right_first_tool": false,
+  "steps": 2,
+  "tool_errors": 0
+ }
+]

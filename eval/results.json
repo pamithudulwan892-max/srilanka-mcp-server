@@ -1,0 +1,24 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "n_cases": 30,
+  "designs": {
+    "specialised": {
+      "answered": 30,
+      "task_success": 1.0,
+      "right_first_tool": 1.0,
+      "avg_tool_calls": 1.4,
+      "avg_seconds": 12.12,
+      "tool_errors": 1,
+      "failed_runs": 0
+    },
+    "sql_only": {
+      "answered": 30,
+      "task_success": 0.867,
+      "right_first_tool": null,
+      "avg_tool_calls": 2.17,
+      "avg_seconds": 13.52,
+      "tool_errors": 0,
+      "failed_runs": 0
+    }
+  }
+}

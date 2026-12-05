@@ -1,0 +1,346 @@
+[
+ {
+  "id": 1,
+  "question": "How many dengue cases did Sri Lanka have in total in 2017?",
+  "tools": [
+   "dengue_cases"
+  ],
+  "answer": [
+   "174687"
+  ]
+ },
+ {
+  "id": 2,
+  "question": "How many dengue cases were reported in Kandy in 2023?",
+  "tools": [
+   "dengue_cases"
+  ],
+  "answer": [
+   "8553"
+  ]
+ },
+ {
+  "id": 3,
+  "question": "What was the dengue case count for Jaffna in 2022?",
+  "tools": [
+   "dengue_cases"
+  ],
+  "answer": [
+   "2572"
+  ]
+ },
+ {
+  "id": 4,
+  "question": "Gampaha dengue cases in 2019?",
+  "tools": [
+   "dengue_cases"
+  ],
+  "answer": [
+   "13447"
+  ]
+ },
+ {
+  "id": 5,
+  "question": "How many dengue cases did nuwara eliya have in 2024?",
+  "tools": [
+   "dengue_cases"
+  ],
+  "answer": [
+   "356"
+  ]
+ },
+ {
+  "id": 6,
+  "question": "Which district had the most dengue cases in 2017?",
+  "tools": [
+   "rank_districts",
+   "dengue_cases"
+  ],
+  "answer": [
+   "Colombo"
+  ]
+ },
+ {
+  "id": 7,
+  "question": "Which three districts had the most dengue cases in 2017?",
+  "tools": [
+   "rank_districts",
+   "dengue_cases"
+  ],
+  "answer": [
+   "Colombo",
+   "Gampaha",
+   "Kandy"
+  ],
+  "all": true
+ },
+ {
+  "id": 8,
+  "question": "Which district had the fewest dengue cases in 2025?",
+  "tools": [
+   "rank_districts",
+   "dengue_cases"
+  ],
+  "answer": [
+   "Mullaitivu"
+  ]
+ },
+ {
+  "id": 9,
+  "question": "Which district got the most rain in 2024?",
+  "tools": [
+   "rank_districts"
+  ],
+  "answer": [
+   "Ratnapura"
+  ]
+ },
+ {
+  "id": 10,
+  "question": "Which district was the driest in 2024 by total rainfall?",
+  "tools": [
+   "rank_districts"
+  ],
+  "answer": [
+   "Mannar"
+  ]
+ },
+ {
+  "id": 11,
+  "question": "What was the hottest district on average in 2025?",
+  "tools": [
+   "rank_districts"
+  ],
+  "answer": [
+   "Mannar"
+  ]
+ },
+ {
+  "id": 12,
+  "question": "Which district had the coolest average temperature in 2025?",
+  "tools": [
+   "rank_districts"
+  ],
+  "answer": [
+   "Nuwara Eliya"
+  ]
+ },
+ {
+  "id": 13,
+  "question": "What is the dengue forecast for Matale for the next 4 weeks?",
+  "tools": [
+   "dengue_forecast"
+  ],
+  "answer": [
+   "452"
+  ]
+ },
+ {
+  "id": 14,
+  "question": "Is Colombo at high risk of dengue in the coming weeks?",
+  "tools": [
+   "dengue_forecast"
+  ],
+  "answer": [
+   "227"
+  ]
+ },
+ {
+  "id": 15,
+  "question": "Which district has the highest dengue forecast for the next 4 weeks?",
+  "tools": [
+   "dengue_forecast"
+  ],
+  "answer": [
+   "Matale",
+   "452"
+  ],
+  "all": true
+ },
+ {
+  "id": 16,
+  "question": "What is the 4-week dengue forecast for Kandy?",
+  "tools": [
+   "dengue_forecast"
+  ],
+  "answer": [
+   "56"
+  ]
+ },
+ {
+  "id": 17,
+  "question": "What was the average retail price of white rice in Sri Lanka in 2024?",
+  "tools": [
+   "food_price_trend",
+   "list_commodities"
+  ],
+  "answer": [
+   "251.81",
+   "251.8",
+   "252"
+  ]
+ },
+ {
+  "id": 18,
+  "question": "How much did eggs cost on average in 2025?",
+  "tools": [
+   "food_price_trend",
+   "list_commodities"
+  ],
+  "answer": [
+   "32.06",
+   "32.1",
+   "32"
+  ]
+ },
+ {
+  "id": 19,
+  "question": "What was the average retail price of a coconut in Colombo markets in 2024?",
+  "tools": [
+   "food_price_trend",
+   "list_commodities"
+  ],
+  "answer": [
+   "107.65",
+   "107.7",
+   "108"
+  ]
+ },
+ {
+  "id": 20,
+  "question": "Average retail price of lentils in 2023?",
+  "tools": [
+   "food_price_trend",
+   "list_commodities"
+  ],
+  "answer": [
+   "316.33",
+   "316.3",
+   "316"
+  ]
+ },
+ {
+  "id": 21,
+  "question": "What did a kilo of wheat flour cost on average in 2022?",
+  "tools": [
+   "food_price_trend",
+   "list_commodities"
+  ],
+  "answer": [
+   "211.46",
+   "211.5",
+   "211"
+  ]
+ },
+ {
+  "id": 22,
+  "question": "How many food markets are in the data?",
+  "tools": [
+   "run_sql",
+   "get_data_guide"
+  ],
+  "answer": [
+   "44"
+  ]
+ },
+ {
+  "id": 23,
+  "question": "Which province is Polonnaruwa in?",
+  "tools": [
+   "run_sql",
+   "get_data_guide"
+  ],
+  "answer": [
+   "North Central"
+  ]
+ },
+ {
+  "id": 24,
+  "question": "How many districts are in Uva province?",
+  "tools": [
+   "run_sql",
+   "get_data_guide"
+  ],
+  "answer": [
+   "2",
+   "two"
+  ]
+ },
+ {
+  "id": 25,
+  "question": "What is the highest number of dengue cases one district ever reported in a single week, and where?",
+  "tools": [
+   "run_sql",
+   "get_data_guide"
+  ],
+  "answer": [
+   "2631"
+  ]
+ },
+ {
+  "id": 26,
+  "question": "What was the average weekly humidity in Colombo in 2023?",
+  "tools": [
+   "run_sql",
+   "get_data_guide"
+  ],
+  "answer": [
+   "85.23",
+   "85.2",
+   "85"
+  ]
+ },
+ {
+  "id": 27,
+  "question": "How many dengue cases were there in the Western province in 2025?",
+  "tools": [
+   "run_sql",
+   "dengue_cases",
+   "get_data_guide"
+  ],
+  "answer": [
+   "21930"
+  ]
+ },
+ {
+  "id": 28,
+  "question": "How many food markets are in Jaffna district?",
+  "tools": [
+   "run_sql",
+   "get_data_guide"
+  ],
+  "answer": [
+   "1",
+   "one"
+  ]
+ },
+ {
+  "id": 29,
+  "question": "What data do you have about Sri Lanka, and which years does it cover?",
+  "tools": [
+   "get_data_guide"
+  ],
+  "answer": [
+   "2006",
+   "2026",
+   "2004",
+   "2025"
+  ],
+  "all": true
+ },
+ {
+  "id": 30,
+  "question": "Which food items can I look up prices for? Name a few.",
+  "tools": [
+   "list_commodities"
+  ],
+  "answer": [
+   "rice",
+   "coconut",
+   "egg",
+   "wheat",
+   "lentil"
+  ],
+  "min_hits": 2
+ }
+]
